@@ -17,4 +17,7 @@ authors:
   - Jing Tang
   - Chu Xiangxiang
   - Chun-Guang Li
+links:
+  Paper: "https://arxiv.org/abs/2611.34440"
+  Code: "https://github.com/AMAP-ML/vSFT"
 ---
