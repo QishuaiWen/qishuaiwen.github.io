@@ -51,7 +51,7 @@ education:
   
 experience:
   - name: MemTensor
-    logo: https://avatars.githubusercontent.com/u/210160027?v=4
+    logo: /assets/images/badges/memtensor.png
     position: Algorithm Engineer Intern
     date: Nov. 2026 - present
   - name: Alibaba Group
