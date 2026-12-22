@@ -50,6 +50,10 @@ education:
   date: Sep. 2020 - Jun. 2024
   
 experience:
+  - name: MemTensor
+    logo: https://avatars.githubusercontent.com/u/210160027?v=4
+    position: Algorithm Engineer Intern
+    date: Nov. 2026 - present
   - name: Alibaba Group
     logo: /assets/images/badges/alibaba.png
     dept: DreamX Team, Amap
